@@ -1,8 +1,8 @@
 # Maintainer-Copilot
 
-[![CI](https://img.shields.io/badge/CI-placeholder-lightgrey)](#)
+[![CI](https://github.com/EchoJohn/Maintainer-Copilot/actions/workflows/ci.yml/badge.svg)](https://github.com/EchoJohn/Maintainer-Copilot/actions/workflows/ci.yml)
 [![Python](https://img.shields.io/badge/Python-3.12%2B-blue)](#)
-[![License](https://img.shields.io/badge/license-placeholder-lightgrey)](#)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
 Maintainer-Copilot 是一个面向开源维护者的 GitHub 自动化管家。它会在收到 Issue 或 Pull Request 后，调用可配置的大语言模型，给出 Issue 分诊结果和 PR 架构审查意见，并将结果发布回 GitHub。
 
@@ -168,6 +168,14 @@ app/
 ├── services/delivery_tracker.py # 重复事件跟踪
 └── main.py                      # FastAPI 入口
 ```
+
+## 发布
+
+当前版本为 `0.1.0` MVP。版本变化记录见 [`CHANGELOG.md`](CHANGELOG.md)。每次提交到 `main` 或创建 Pull Request 时，GitHub Actions 会执行 Python 校验和 Docker 构建。
+
+## 许可证
+
+本项目以 MIT License 发布，详情见 [`LICENSE`](LICENSE)。
 
 ## 使用声明与隐私提醒
 
