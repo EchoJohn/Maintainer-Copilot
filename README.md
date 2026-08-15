@@ -157,3 +157,4 @@ app/
 - 建议在反向代理层启用 HTTPS、限制 `/webhooks/github` 的请求体大小，并配置访问日志脱敏。
 - 模型输出是维护建议，不是自动合并门禁。服务只会发布评论、回复和建议标签，不会修改代码或合并 PR。
 - 当前 MVP 的 BackgroundTasks 适合单实例和中小规模仓库；服务已在单进程内按 `X-GitHub-Delivery` 做 TTL 幂等和请求体限流。需要跨实例可靠投递时，应把 `background_tasks.add_task` 替换为持久队列消费者，并将 delivery ID 幂等记录放入共享存储。
+<!-- PR review webhook test -->
